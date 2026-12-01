@@ -1,4 +1,4 @@
-/* First-party campaign attribution for CFS enquiry and checkout records. */
+/* Consent-first campaign attribution for CFS enquiry and checkout records. */
 (function () {
   const storageKey = 'cfsAttribution';
   const maxAgeMs = 90 * 24 * 60 * 60 * 1000;
@@ -24,7 +24,23 @@
     return values;
   }
 
+  function hasAdvertisingConsent() {
+    try {
+      return window.localStorage.getItem('silktideCookieChoice_advertising_cfs') === 'true';
+    } catch {
+      return false;
+    }
+  }
+
+  function clearStoredAttribution() {
+    try { window.localStorage.removeItem(storageKey); } catch {}
+  }
+
   function readStoredAttribution() {
+    if (!hasAdvertisingConsent()) {
+      clearStoredAttribution();
+      return null;
+    }
     try {
       const stored = JSON.parse(window.localStorage.getItem(storageKey));
       if (!stored || typeof stored !== 'object' || typeof stored.timestamp !== 'number' || Date.now() - stored.timestamp > maxAgeMs) {
@@ -53,7 +69,7 @@
     const current = currentUrlAttribution();
     const values = { ...current, ...stored };
 
-    if (Object.keys(values).length) {
+    if (hasAdvertisingConsent() && Object.keys(values).length) {
       try {
         window.localStorage.setItem(storageKey, JSON.stringify({ timestamp: storedRecord?.timestamp || Date.now(), values }));
       } catch {
@@ -66,9 +82,44 @@
 
   let attribution = persistFirstAttribution();
 
+  function syncConsent() {
+    if (!hasAdvertisingConsent()) {
+      clearStoredAttribution();
+      attribution = {};
+      return;
+    }
+    const current = currentUrlAttribution();
+    const stored = readStoredAttribution()?.values || {};
+    attribution = { ...current, ...stored, ...attribution };
+    if (Object.keys(attribution).length) {
+      try {
+        window.localStorage.setItem(storageKey, JSON.stringify({ timestamp: Date.now(), values: cleanAttribution(attribution) }));
+      } catch {}
+    }
+  }
+
+  window.addEventListener('cfs:advertising-consent', (event) => {
+    if (event.detail?.granted) syncConsent();
+    else {
+      clearStoredAttribution();
+      attribution = {};
+    }
+  });
+
   window.cfsAttribution = {
     get: function () {
-      attribution = { ...currentUrlAttribution(), ...(readStoredAttribution()?.values || {}), ...attribution };
+      const current = currentUrlAttribution();
+      if (!hasAdvertisingConsent()) {
+        // Keep incoming parameters in memory for this page only; no browser
+        // storage is written before consent.
+        return cleanAttribution(current);
+      }
+      attribution = { ...current, ...(readStoredAttribution()?.values || {}), ...attribution };
+      if (Object.keys(attribution).length) {
+        try {
+          window.localStorage.setItem(storageKey, JSON.stringify({ timestamp: Date.now(), values: cleanAttribution(attribution) }));
+        } catch {}
+      }
       return cleanAttribution(attribution);
     }
   };

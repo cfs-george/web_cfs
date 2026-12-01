@@ -17,7 +17,7 @@
 
   window.silktideCookieBannerManager.updateCookieBannerConfig({
     bannerSuffix: "cfs",
-    background: { showBackground: true },
+    background: { showBackground: false },
     cookieIcon: { position: "bottomLeft" },
     cookieTypes: [
       {
@@ -39,12 +39,12 @@
     text: {
       banner: {
         description: "<p>We use necessary cookies to make this website work. With your permission, we also use cookies for advertising measurement, including Google Ads.</p>",
-        acceptAllButtonText: "Accept",
-        acceptAllButtonAccessibleLabel: "Accept advertising measurement cookies",
-        rejectNonEssentialButtonText: "Reject non-essential",
-        rejectNonEssentialButtonAccessibleLabel: "Reject non-essential cookies",
-        preferencesButtonText: "Preferences",
-        preferencesButtonAccessibleLabel: "Open cookie preferences"
+        acceptAllButtonText: "Accept all",
+        acceptAllButtonAccessibleLabel: "Accept all optional cookies",
+        rejectNonEssentialButtonText: "Reject optional",
+        rejectNonEssentialButtonAccessibleLabel: "Reject optional cookies",
+        preferencesButtonText: "Manage preferences",
+        preferencesButtonAccessibleLabel: "Manage cookie preferences"
       },
       preferences: {
         title: "Cookie preferences",
@@ -53,6 +53,6 @@
         creditLinkAccessibleLabel: "Get this banner for free"
       }
     },
-    position: { banner: "bottomLeft" }
+    position: { banner: "bottomCenter" }
   });
 })();

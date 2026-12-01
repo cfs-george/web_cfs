@@ -32,6 +32,11 @@ const cfsSeoPurchaseConversionDestination =
     }
   }
 
+  let conversionSent = false;
+  function onAdvertisingConsent(event) {
+    if (event.detail?.granted) trySendPurchaseConversion();
+  }
+
   function isValidSessionId(value) {
     return typeof value === 'string' && /^cs_(?:test|live)_[A-Za-z0-9_]{8,}$/.test(value);
   }
@@ -41,7 +46,7 @@ const cfsSeoPurchaseConversionDestination =
   }
 
   async function trySendPurchaseConversion() {
-    if (!cfsSeoPurchaseConversionDestination || !isValidSessionId(sessionId) || !hasAdvertisingConsent() || wasHandled() || typeof window.gtag !== 'function') return;
+    if (conversionSent || !cfsSeoPurchaseConversionDestination || !isValidSessionId(sessionId) || !hasAdvertisingConsent() || wasHandled() || typeof window.gtag !== 'function') return;
 
     for (let attempt = 0; attempt < maxAttempts; attempt += 1) {
       try {
@@ -52,6 +57,7 @@ const cfsSeoPurchaseConversionDestination =
 
         if (response.ok && result.eligible === true && result.mode === 'live' && typeof result.transactionId === 'string' && typeof result.value === 'number' && typeof result.currency === 'string') {
           markHandled();
+          conversionSent = true;
           window.gtag('event', 'conversion', {
             send_to: cfsSeoPurchaseConversionDestination,
             value: result.value,
@@ -68,5 +74,6 @@ const cfsSeoPurchaseConversionDestination =
     }
   }
 
+  window.addEventListener('cfs:advertising-consent', onAdvertisingConsent);
   trySendPurchaseConversion();
 })();

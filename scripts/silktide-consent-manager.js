@@ -21,7 +21,6 @@ class SilktideCookieBanner {
 
 		if (this.shouldShowBanner()) {
 			this.createBanner();
-			this.showBackdrop();
 		} else {
 			this.showCookieIcon();
 		}
@@ -503,10 +502,14 @@ class SilktideCookieBanner {
 		this.modal.style.display = show ? "flex" : "none";
 
 		if (show) {
-			this.showBackdrop();
 			this.hideCookieIcon();
-			this.removeBanner();
-			this.preventBodyScroll();
+			if (this.hasSetInitialCookieChoices()) {
+				this.showBackdrop();
+				this.removeBanner();
+				this.preventBodyScroll();
+			} else {
+				this.hideBackdrop();
+			}
 
 			// Focus the close button
 			const modalCloseButton = this.modal.querySelector(".modal-close");
@@ -519,14 +522,11 @@ class SilktideCookieBanner {
 
 			this.updateCheckboxState(false); // read from storage when opening
 		} else {
-			// Set that an initial choice was made when closing the modal
-			this.setInitialCookieChoiceMade();
-
-			// Save current checkbox states to storage
-			this.updateCheckboxState(true);
+			// Closing preferences without an explicit action is not consent.
+			if (this.hasSetInitialCookieChoices()) this.updateCheckboxState(true);
 
 			this.hideBackdrop();
-			this.showCookieIcon();
+			if (this.hasSetInitialCookieChoices()) this.showCookieIcon();
 			this.allowBodyScroll();
 
 			// Trigger optional onPreferencesClose callback
@@ -652,7 +652,6 @@ class SilktideCookieBanner {
 			acceptButton?.addEventListener("click", () => this.handleCookieChoice(true));
 			rejectButton?.addEventListener("click", () => this.handleCookieChoice(false));
 			preferencesButton?.addEventListener("click", () => {
-				this.showBackdrop();
 				this.toggleModal(true);
 			});
 
@@ -698,9 +697,9 @@ class SilktideCookieBanner {
 				if (hasMadeFirstChoice) {
 					// run through the callbacks based on the current localStorage state
 					this.runStoredCookiePreferenceCallbacks();
-				} else {
-					// handle the case where the user closes without making a choice for the first time
-					this.handleClosedWithNoChoice();
+				} else if (this.banner) {
+					this.banner.style.display = "block";
+					this.banner.querySelector(".preferences")?.focus();
 				}
 			});
 			acceptAllButton?.addEventListener("click", () => this.handleCookieChoice(true));
@@ -762,6 +761,13 @@ class SilktideCookieBanner {
 							} else if (!isAccepted && typeof cookieType.onReject === "function") {
 								cookieType.onReject();
 							}
+							if (!this.hasSetInitialCookieChoices()) {
+								this.setInitialCookieChoiceMade();
+								this.showCookieIcon();
+								this.removeBanner();
+							}
+							this.updateCheckboxState(false);
+							this.toggleModal(false);
 						}
 					}
 				});
