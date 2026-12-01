@@ -230,18 +230,30 @@
 
 @media (max-width: 600px) {
   #silktide-banner {
-    bottom: max(8px, env(safe-area-inset-bottom));
-    left: 8px;
-    right: 8px;
+    bottom: max(6px, env(safe-area-inset-bottom));
+    left: 4px;
+    right: 4px;
     width: auto;
     max-width: none;
-    padding: 12px 14px;
-    max-height: min(58vh, 420px);
+    padding: 9px 11px;
+    max-height: min(48vh, 340px);
     overflow-y: auto;
   }
-  #silktide-banner .actions { gap: 8px; margin-top: 8px; }
-  #silktide-banner .actions .st-button { padding: 8px 10px; font-size: 14px; line-height: 20px; }
-  #silktide-banner p { font-size: 14px; line-height: 20px; margin-bottom: 8px; }
+  #silktide-banner .actions {
+    gap: 6px;
+    margin-top: 6px;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  #silktide-banner .actions .st-button {
+    flex: 1 1 auto;
+    padding: 6px 8px;
+    font-size: 13px;
+    line-height: 18px;
+  }
+  #silktide-banner .actions-row { gap: 8px; }
+  #silktide-banner .preferences { font-size: 14px; }
+  #silktide-banner p { font-size: 13px; line-height: 18px; margin-bottom: 5px; }
 }
 
 #silktide-banner .actions-row {
