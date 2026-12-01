@@ -65,7 +65,8 @@ test('SEO purchase conversion only sends verified live Stripe payments', async (
   const script = await readFile(new URL('scripts/cfs-seo-purchase-conversion.js', root), 'utf8');
   const thankYou = await readFile(new URL('seo-management/thank-you/index.html', root), 'utf8');
   assert.match(script, /AW-18589141066\/QDNOCMX3mb4dEMqQ_59F/);
-  assert.match(script, /if \(!cfsSeoPurchaseConversionDestination/);
+  assert.match(script, /if \(conversionSent \|\| !cfsSeoPurchaseConversionDestination/);
+  assert.match(script, /window\.addEventListener\('cfs:advertising-consent', onAdvertisingConsent\)/);
   assert.match(script, /credentials: 'omit'/);
   assert.match(script, /result\.mode === 'live'/);
   assert.match(script, /transaction_id: result\.transactionId/);
