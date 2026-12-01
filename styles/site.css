@@ -101,7 +101,8 @@ nav{justify-content:center}
 nav{gap:12px 18px}
 nav a{font-size:.85rem}
 .hero-inner{padding:55px 22px 140px}
-.hero-row,.about-section{grid-template-columns:1fr;gap:28px}
+.hero-row,.about-section{grid-template-columns:minmax(0,1fr);gap:28px}
+.hero-row .style-box{width:100%;max-width:100%;min-width:0}
 .seo-package,.seo-testimonials,.seo-enquiry{gap:28px}
 .hero-section{min-height:0}
 .hero-summary{padding:0 12px}
