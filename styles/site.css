@@ -133,3 +133,6 @@ footer .button{overflow-wrap:anywhere;max-width:100%;font-size:.9rem}
 @media(max-width:600px){.seo-pricing{padding-top:24px;padding-bottom:32px}.seo-pricing-card{padding:22px 18px;border-radius:16px}.seo-pricing-header{gap:14px}.seo-pricing-price strong{font-size:2rem}.seo-pricing-features{grid-template-columns:1fr;gap:10px}.seo-pricing-card .seo-cta-actions{gap:8px}.seo-pricing-card .seo-cta-actions>.button{padding:10px 12px;font-size:.9rem}}
 
 @media(max-width:800px){.seo-hero::before{background-image:url('/images/background_city_compressed_heavy.webp')}}
+
+.seo-comparison-wrap{width:100%;max-width:none;overflow-x:auto}.seo-comparison{width:100%;table-layout:fixed;border-collapse:collapse}.seo-comparison th,.seo-comparison td{padding:16px 20px;text-align:left;border-bottom:1px solid #304146}.seo-comparison thead th:not(:first-child),.seo-comparison tbody td{text-align:center}.seo-comparison th:first-child{width:48%}.seo-comparison th:nth-child(2),.seo-comparison th:nth-child(3){width:26%}
+
