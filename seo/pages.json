@@ -433,5 +433,168 @@
         "url": "https://cyberfreaksoftware.co.uk/"
       }
     }
+  },
+  "ai-search-optimisation/index.html": {
+    "title": "AI Search Optimisation + SEO | CyberFreak Software",
+    "description": "Improve your business visibility across ChatGPT, AI search and Google with fully managed AI search optimisation, Business Hub setup and ongoing SEO management.",
+    "name": "AI Search Optimisation + SEO",
+    "type": "WebPage",
+    "service": {
+      "name": "AI Search Optimisation + SEO",
+      "serviceType": "AI search optimisation, generative engine optimisation and search engine optimisation management",
+      "description": "Initial SEO and AI search visibility assessment, eligible ChatGPT Business Hub and Business Agent support, technical AI search optimisation and ongoing AI visibility monitoring, Google Search Console management, keyword recommendations and monthly reporting."
+    }
+  },
+  "blog/what-is-ai-search-optimisation/index.html": {
+    "title": "What Is AI Search Optimisation and Why Does Your Business Need It? | Cyberfreak Software",
+    "description": "Understand AI search optimisation, how customers discover businesses through AI tools and practical steps that support discoverability.",
+    "name": "What Is AI Search Optimisation and Why Does Your Business Need It?",
+    "type": "BlogPosting",
+    "image": "/images/blog-seo-management.png",
+    "socialImage": "/images/cfs_logo_dark.png",
+    "imageAlt": "Illustration for What Is AI Search Optimisation and Why Does Your Business Need It?",
+    "article": {
+      "headline": "What Is AI Search Optimisation and Why Does Your Business Need It?",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "Cyberfreak Software",
+        "url": "https://cyberfreaksoftware.co.uk/"
+      }
+    }
+  },
+  "blog/what-is-generative-engine-optimisation/index.html": {
+    "title": "What Is Generative Engine Optimisation (GEO)? A Guide for Businesses | Cyberfreak Software",
+    "description": "A practical business guide to generative engine optimisation, answer engine optimisation and how GEO complements SEO.",
+    "name": "What Is Generative Engine Optimisation (GEO)? A Guide for Businesses",
+    "type": "BlogPosting",
+    "image": "/images/blog-seo-management.png",
+    "socialImage": "/images/cfs_logo_dark.png",
+    "imageAlt": "Illustration for What Is Generative Engine Optimisation (GEO)? A Guide for Businesses",
+    "article": {
+      "headline": "What Is Generative Engine Optimisation (GEO)? A Guide for Businesses",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "Cyberfreak Software",
+        "url": "https://cyberfreaksoftware.co.uk/"
+      }
+    }
+  },
+  "blog/how-to-improve-business-visibility-chatgpt/index.html": {
+    "title": "How to Improve Your Business Visibility on ChatGPT | Cyberfreak Software",
+    "description": "Practical ways to make your business information clearer and monitor available ChatGPT discovery signals without promises of recommendation.",
+    "name": "How to Improve Your Business Visibility on ChatGPT",
+    "type": "BlogPosting",
+    "image": "/images/blog-seo-management.png",
+    "socialImage": "/images/cfs_logo_dark.png",
+    "imageAlt": "Illustration for How to Improve Your Business Visibility on ChatGPT",
+    "article": {
+      "headline": "How to Improve Your Business Visibility on ChatGPT",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "Cyberfreak Software",
+        "url": "https://cyberfreaksoftware.co.uk/"
+      }
+    }
+  },
+  "blog/chatgpt-business-hub-guide/index.html": {
+    "title": "What Is ChatGPT Business Hub and Why Should Your Business Be Using It? | Cyberfreak Software",
+    "description": "Learn what ChatGPT Business Hub can offer eligible businesses, including profile management, verification and available insights.",
+    "name": "What Is ChatGPT Business Hub and Why Should Your Business Be Using It?",
+    "type": "BlogPosting",
+    "image": "/images/blog-seo-management.png",
+    "socialImage": "/images/cfs_logo_dark.png",
+    "imageAlt": "Illustration for What Is ChatGPT Business Hub and Why Should Your Business Be Using It?",
+    "article": {
+      "headline": "What Is ChatGPT Business Hub and Why Should Your Business Be Using It?",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "Cyberfreak Software",
+        "url": "https://cyberfreaksoftware.co.uk/"
+      }
+    }
+  },
+  "blog/seo-vs-geo/index.html": {
+    "title": "SEO vs GEO: What’s the Difference and Does Your Business Need Both? | Cyberfreak Software",
+    "description": "Compare traditional SEO and generative engine optimisation, and see how both can contribute to a clear search visibility plan.",
+    "name": "SEO vs GEO: What’s the Difference and Does Your Business Need Both?",
+    "type": "BlogPosting",
+    "image": "/images/blog-seo-management.png",
+    "socialImage": "/images/cfs_logo_dark.png",
+    "imageAlt": "Illustration for SEO vs GEO: What’s the Difference and Does Your Business Need Both?",
+    "article": {
+      "headline": "SEO vs GEO: What’s the Difference and Does Your Business Need Both?",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "Cyberfreak Software",
+        "url": "https://cyberfreaksoftware.co.uk/"
+      }
+    }
+  },
+  "blog/what-are-chatgpt-business-agents/index.html": {
+    "title": "What Are ChatGPT Business Agents and How Can They Help Your Business? | Cyberfreak Software",
+    "description": "Understand what business agents can do, how eligibility works and why an agent is separate from organic ChatGPT recommendations.",
+    "name": "What Are ChatGPT Business Agents and How Can They Help Your Business?",
+    "type": "BlogPosting",
+    "image": "/images/blog-seo-management.png",
+    "socialImage": "/images/cfs_logo_dark.png",
+    "imageAlt": "Illustration for What Are ChatGPT Business Agents and How Can They Help Your Business?",
+    "article": {
+      "headline": "What Are ChatGPT Business Agents and How Can They Help Your Business?",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "Cyberfreak Software",
+        "url": "https://cyberfreaksoftware.co.uk/"
+      }
+    }
+  },
+  "blog/ai-search-readiness-guide/index.html": {
+    "title": "Is Your Website Ready for AI Search? A Technical Optimisation Guide | Cyberfreak Software",
+    "description": "Check crawlability, indexing, structured data and website content for AI search readiness, with realistic guidance on llms.txt.",
+    "name": "Is Your Website Ready for AI Search? A Technical Optimisation Guide",
+    "type": "BlogPosting",
+    "image": "/images/blog-seo-management.png",
+    "socialImage": "/images/cfs_logo_dark.png",
+    "imageAlt": "Illustration for Is Your Website Ready for AI Search? A Technical Optimisation Guide",
+    "article": {
+      "headline": "Is Your Website Ready for AI Search? A Technical Optimisation Guide",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "Cyberfreak Software",
+        "url": "https://cyberfreaksoftware.co.uk/"
+      }
+    }
+  },
+  "blog/ai-visibility-monitoring/index.html": {
+    "title": "How to Monitor and Measure Your Business Visibility in AI Search | Cyberfreak Software",
+    "description": "Learn how to track available AI search mentions, website clicks and discovery topics while separating evidence from assumptions.",
+    "name": "How to Monitor and Measure Your Business Visibility in AI Search",
+    "type": "BlogPosting",
+    "image": "/images/blog-seo-management.png",
+    "socialImage": "/images/cfs_logo_dark.png",
+    "imageAlt": "Illustration for How to Monitor and Measure Your Business Visibility in AI Search",
+    "article": {
+      "headline": "How to Monitor and Measure Your Business Visibility in AI Search",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@type": "Organization",
+        "name": "Cyberfreak Software",
+        "url": "https://cyberfreaksoftware.co.uk/"
+      }
+    }
   }
 }
