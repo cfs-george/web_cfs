@@ -1,15 +1,36 @@
 # Cyberfreak Software
 
-Cyberfreak Software Limited is a UK software business providing ongoing SEO Management as its primary service, alongside branded booking website deployments and independent software projects. SEO Management covers Google Search Console monitoring, sitemap-related management, monthly reporting and practical keyword recommendations; content creation, bespoke development and substantial technical work are separately agreed. The website also publishes practical guides on search visibility, website launches, booking journeys and software.
+Cyberfreak Software Limited is an independent UK provider of SEO Management, AI Search Optimisation + SEO, branded website deployments and software development. CFS is not an official OpenAI partner.
 
 ## Main visitor journeys
 
-- [Cyberfreak Software home](https://cyberfreaksoftware.co.uk/): overview of SEO Management, Website Deployments and Software House work; use the site contact dialog to make an enquiry.
-- [SEO Management](https://cyberfreaksoftware.co.uk/seo-management/): service scope, monthly reporting, technical configuration and enquiry route.
+- [Cyberfreak Software home](https://cyberfreaksoftware.co.uk/): overview of AI Search Optimisation, SEO Management, Website Deployments and Software House work.
+- [AI Search Optimisation + SEO](https://cyberfreaksoftware.co.uk/ai-search-optimisation/): fully managed AI search optimisation alongside the existing SEO Management service. Initial setup is £999 one-off; ongoing management is £199 per month.
+- [SEO Management](https://cyberfreaksoftware.co.uk/seo-management/): standalone Google Search Console monitoring, sitemap oversight, keyword recommendations and monthly reporting for £125 per month.
 - [Website Deployments](https://try.cyberfreaksoftware.co.uk/): external CFS booking-website deployment platform.
 - [Software House](https://cyberfreaksoftware.co.uk/software-house/): portfolio of platforms, applications and independent projects.
+- [Contact](https://cyberfreaksoftware.co.uk/): use the site contact dialog to make an enquiry.
 
-## Core guides and content
+## AI Search Optimisation + SEO
+
+The service combines established SEO Management with AI visibility work. Initial setup includes an SEO and AI visibility assessment; eligible ChatGPT Business Hub setup and verification assistance; Business Agent configuration, testing and publication where eligible; business and service information optimisation; technical crawling, indexing, robots.txt, sitemap and structured data review; appropriate AI crawler accessibility improvements; relevant product feed configuration where supported; and consideration of llms.txt as an experimental measure.
+
+Ongoing management includes ChatGPT Business Hub management, monitoring of available business mentions, website clicks and discovery insights, AI search recommendations, profile and Business Agent updates where appropriate, Google Search Console monitoring, keyword recommendations, search visibility and indexing monitoring, and a combined monthly SEO and AI visibility report. The monthly service does not include unlimited development work or recurring article production.
+
+Business Hub and Business Agent features depend on platform eligibility and verification. Creating an Agent does not automatically improve organic ChatGPT recommendations. CFS does not guarantee AI recommendations, citations, rankings or customer acquisition. llms.txt is not presented as an established AI ranking factor. VAT treatment, cancellation terms and additional charges follow existing CFS policies and agreed arrangements.
+
+## AI search and GEO guides
+
+- [What Is AI Search Optimisation and Why Does Your Business Need It?](https://cyberfreaksoftware.co.uk/blog/what-is-ai-search-optimisation/)
+- [What Is Generative Engine Optimisation (GEO)? A Guide for Businesses](https://cyberfreaksoftware.co.uk/blog/what-is-generative-engine-optimisation/)
+- [How to Improve Your Business Visibility on ChatGPT](https://cyberfreaksoftware.co.uk/blog/how-to-improve-business-visibility-chatgpt/)
+- [What Is ChatGPT Business Hub and Why Should Your Business Be Using It?](https://cyberfreaksoftware.co.uk/blog/chatgpt-business-hub-guide/)
+- [SEO vs GEO: What's the Difference and Does Your Business Need Both?](https://cyberfreaksoftware.co.uk/blog/seo-vs-geo/)
+- [What Are ChatGPT Business Agents and How Can They Help Your Business?](https://cyberfreaksoftware.co.uk/blog/what-are-chatgpt-business-agents/)
+- [Is Your Website Ready for AI Search? A Technical Optimisation Guide](https://cyberfreaksoftware.co.uk/blog/ai-search-readiness-guide/)
+- [How to Monitor and Measure Your Business Visibility in AI Search](https://cyberfreaksoftware.co.uk/blog/ai-visibility-monitoring/)
+
+## Existing SEO and website guides
 
 - [Blog](https://cyberfreaksoftware.co.uk/blog/): index of CFS articles.
 - [Why SEO Management Matters](https://cyberfreaksoftware.co.uk/blog/why-seo-management-matters/)
@@ -22,5 +43,5 @@ Cyberfreak Software Limited is a UK software business providing ongoing SEO Mana
 
 ## Service information
 
-- [Terms of Service](https://cyberfreaksoftware.co.uk/terms/): general service terms and SEO Management scope.
+- [Terms of Service](https://cyberfreaksoftware.co.uk/terms/): general service terms; specific deliverables and commercial arrangements are agreed with each client.
 - [Privacy Policy](https://cyberfreaksoftware.co.uk/privacy-policy/): information handling for enquiries and services.
