@@ -136,3 +136,6 @@ footer .button{overflow-wrap:anywhere;max-width:100%;font-size:.9rem}
 
 .seo-comparison-wrap{width:100%;max-width:none;overflow-x:auto}.seo-comparison{width:100%;table-layout:fixed;border-collapse:collapse}.seo-comparison th,.seo-comparison td{padding:16px 20px;text-align:left;border-bottom:1px solid #304146}.seo-comparison thead th:not(:first-child),.seo-comparison tbody td{text-align:center}.seo-comparison th:first-child{width:48%}.seo-comparison th:nth-child(2),.seo-comparison th:nth-child(3){width:26%}
 
+
+.ai-search-comparison{display:block;width:100%;max-width:100%;overflow-x:auto}.ai-search-comparison table{display:table;width:100%;min-width:100%;table-layout:fixed;border-collapse:collapse}.ai-search-comparison th,.ai-search-comparison td{padding:16px 20px}.ai-search-comparison th:first-child{width:48%}.ai-search-comparison th:nth-child(2),.ai-search-comparison th:nth-child(3){width:26%}
+
